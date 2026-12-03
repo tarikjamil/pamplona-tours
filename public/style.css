@@ -19,6 +19,31 @@
   overflow: visible;
 }
 
+/* Package page “Other Packages”: dark arrows on yellow background */
+.section.is--otherpackages .heading--80.is--other-packages {
+  position: relative;
+  z-index: 1;
+}
+
+.swiper-nav.is--other {
+  z-index: 10;
+  pointer-events: auto;
+}
+
+.swiper-nav.is--other .swiper-arrow,
+.swiper-arrow.is--dark {
+  color: #141414;
+}
+
+.swiper-nav.is--other .swiper-arrow path,
+.swiper-arrow.is--dark path {
+  stroke: currentColor;
+}
+
+.swiper-nav.is--other .swiper-button-disabled {
+  opacity: 0.35;
+}
+
 .swiper-button-prev,
 .swiper-button-next,
 .swiper-arrow {
