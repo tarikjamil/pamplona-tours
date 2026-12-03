@@ -11,7 +11,7 @@
 
 .slider1 .swiper-track,
 .slider1 .swiper-track.swiper {
-  overflow: hidden;
+  overflow: visible;
   width: 100%;
 }
 

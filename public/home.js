@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     new Swiper(el, {
       slidesPerView: 1,
-      spaceBetween: 24,
+      spaceBetween: 16,
       watchOverflow: true,
       navigation: {
         nextEl: root.querySelector(".swiper-button-next"),
@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
       breakpoints: {
         992: {
           slidesPerView: 2,
-          spaceBetween: 48,
+          spaceBetween: 32,
         },
       },
     });
