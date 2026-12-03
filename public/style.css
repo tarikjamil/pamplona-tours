@@ -1,0 +1,602 @@
+.main-wrapper {
+  opacity: 0;
+}
+
+/* Swiper (replaces Splide) — clip slides on track only; arrows sit outside above */
+.slider1.swiper {
+  position: relative;
+  width: 100%;
+  overflow: visible; /* beat Swiper CDN .swiper { overflow: hidden } so arrows show */
+}
+
+.slider1 .swiper-track,
+.slider1 .swiper-track.swiper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slider1 .swiper-slide {
+  overflow: visible;
+}
+
+.swiper-button-prev,
+.swiper-button-next,
+.swiper-arrow {
+  position: static;
+  margin: 0;
+  width: auto;
+  height: auto;
+  background: none;
+  color: inherit;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  content: none;
+  display: none;
+}
+
+.swiper-arrow svg {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+@media screen and (max-width: 991px) {
+  .swiper-nav {
+    display: none;
+  }
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.line-animation-split {
+  overflow: hidden;
+  padding: 0.1em;
+}
+
+[animation="loading-split"] {
+  padding: 0em !important;
+}
+
+.animation-split-fade,
+.line-split-fade {
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  background: transparent;
+  width: 10px;
+  height: 10px;
+  mix-blend-mode: difference;
+  right: 8px;
+}
+/*track*/
+::-webkit-scrollbar-track {
+  background-color: transparent;
+  position: fixed;
+  width: 0px;
+  margin-right: 10px;
+  right: 8px;
+}
+/*thumb*/
+::-webkit-scrollbar-thumb {
+  background: white;
+  border-width: 10px;
+  border-style: solid;
+  right: 10px;
+  position: fixed;
+  border-radius: 100px;
+  right: 8px;
+}
+
+.navbar-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.w-richtext figure.w-richtext-align-fullwidth {
+  max-width: none !important;
+}
+
+.w-richtext figure.w-richtext-align-fullwidth div {
+  width: 100% !important;
+}
+
+.w-richtext figure.w-richtext-align-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Age of Union–style navbar: hide on scroll down, show on scroll up */
+.navbar--bg,
+.menu-link,
+.logo-wrapper,
+.navbar-reserve-btn {
+  transition:
+    transform 0.3s cubic-bezier(0.38, 0.005, 0.215, 1),
+    opacity 0.3s cubic-bezier(0.38, 0.005, 0.215, 1);
+  will-change: transform;
+}
+
+.navbar.is--scrolled .navbar--bg {
+  opacity: 1;
+}
+
+html.is--nav-hidden:not(.has-nav-open) .navbar--bg,
+html.is--nav-hidden:not(.has-nav-open) .menu-link,
+html.is--nav-hidden:not(.has-nav-open) .logo-wrapper,
+html.is--nav-hidden:not(.has-nav-open) .navbar-reserve-btn {
+  transform: translate3d(0, -120%, 0);
+  pointer-events: none;
+}
+
+/* Age of Union–style menu curtain (outer down + inner up) */
+.navbar-menu {
+  transform: translate3d(0, -105%, 0);
+  visibility: hidden;
+  transition:
+    transform 0.6s cubic-bezier(0.38, 0.005, 0.215, 1),
+    visibility 0s 0.6s linear;
+  will-change: transform;
+}
+
+html.has-nav-open .navbar-menu,
+html.is--nav-closing .navbar-menu {
+  display: flex !important;
+  height: 100vh !important;
+  max-height: 100vh !important;
+  opacity: 1 !important;
+}
+
+html.has-nav-open .navbar-menu {
+  transform: translate3d(0, 0, 0);
+  visibility: visible;
+  transition:
+    transform 0.6s cubic-bezier(0.38, 0.005, 0.215, 1),
+    visibility 0s 0s linear;
+}
+
+html.is--nav-closing .navbar-menu {
+  transform: translate3d(0, -105%, 0);
+  visibility: hidden;
+}
+
+.navbar-menu-elements-inside,
+.navbar-menu .opacity-50 {
+  transform: translate3d(0, 100%, 0);
+  transition: transform 0.6s cubic-bezier(0.38, 0.005, 0.215, 1);
+  will-change: transform;
+}
+
+html.has-nav-open .navbar-menu-elements-inside,
+html.has-nav-open .navbar-menu .opacity-50 {
+  transform: translate3d(0, 0, 0);
+}
+
+html.is--nav-closing .navbar-menu-elements-inside,
+html.is--nav-closing .navbar-menu .opacity-50 {
+  transform: translate3d(0, 100%, 0);
+}
+
+html.has-nav-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar--bg,
+  .menu-link,
+  .logo-wrapper,
+  .navbar-reserve-btn,
+  .navbar-menu,
+  .navbar-menu-elements-inside,
+  .navbar-menu .opacity-50 {
+    transition: none !important;
+  }
+}
+
+.faq--question .heading--28,
+.faq--question .heading--24 {
+  flex: 1;
+  margin: 0;
+}
+
+.faq--icon {
+  transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.faq--question.open .faq--icon {
+  transform: rotate(45deg);
+}
+
+.faq--response {
+  height: 0px;
+  overflow: hidden;
+}
+
+/* HubSpot forms — match site aesthetic */
+.hubspot-form,
+.hubspot-form form.hs-form,
+.hubspot-form .hs-form,
+.hubspot-form .hs-form > *,
+.hubspot-form fieldset,
+.hubspot-form .field,
+.hubspot-form .input {
+  max-width: none !important;
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+.hubspot-form {
+  color: var(--black, #141414);
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.hubspot-form form.hs-form,
+.hubspot-form .hs-form {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1rem;
+  row-gap: 1rem;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.hubspot-form fieldset {
+  margin: 0 !important;
+  border: 0;
+  padding: 0;
+}
+
+.hubspot-form .hs-form-field,
+.hubspot-form .hs-form-field.hs-form-field {
+  float: none !important;
+  clear: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+.hubspot-form .form-columns-1,
+.hubspot-form .form-columns-2,
+.hubspot-form .form-columns-3 {
+  display: grid !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  grid-column: 1 / -1;
+}
+
+.hubspot-form .form-columns-1 {
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.hubspot-form .form-columns-2 {
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.hubspot-form .form-columns-2 .hs-form-field {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+/* First + last name share one row (HubSpot ships them in separate fieldsets) */
+.hubspot-form fieldset:has(.hs_firstname) {
+  display: contents !important;
+}
+
+.hubspot-form .hs-richtext {
+  display: none !important;
+}
+
+.hubspot-form .hs_firstname {
+  grid-column: 1;
+}
+
+.hubspot-form fieldset:has(.hs_lastname) {
+  grid-column: 2;
+  grid-template-columns: 1fr;
+}
+
+.hubspot-form .hs-submit,
+.hubspot-form input[type="hidden"],
+.hubspot-form iframe {
+  grid-column: 1 / -1;
+}
+
+/* Collapse HubSpot hidden/dependent empty rows so grid gap stays even */
+.hubspot-form fieldset:has(.hs-form-field[style*="display: none"]):not(:has(.hs-form-field:not([style*="display: none"]))),
+.hubspot-form fieldset:has(.hs-form-field[style*="display:none"]):not(:has(.hs-form-field:not([style*="display:none"]))) {
+  display: none !important;
+}
+
+/* Dependent follow-up fields (e.g. Travel Agency Name) — same 1rem as form row-gap */
+.hubspot-form .hs-dependent-field {
+  display: flex !important;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.hubspot-form .hs-form-field > .hs-dependent-field,
+.hubspot-form .hs-dependent-field > .hs-dependent-field {
+  margin-top: 0 !important;
+}
+
+.hubspot-form .hs-richtext h1,
+.hubspot-form .hs-richtext h2,
+.hubspot-form .hs-richtext h3 {
+  margin: 0 0 0.75rem;
+  font-family: roca, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: var(--letter-spacing, -0.02em);
+  text-wrap: balance;
+  color: var(--black, #141414);
+}
+
+.hubspot-form .hs-richtext p {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: var(--black, #141414);
+}
+
+.hubspot-form .hs-form-field {
+  position: relative;
+}
+
+/* Cubania-style: labels become placeholders (kept for a11y) */
+.hubspot-form .hs-form-field:not(.hs-fieldtype-radio):not(.hs-fieldtype-checkbox) > label {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.hubspot-form .hs-fieldtype-checkbox > label {
+  display: block;
+  margin: 0 0 0.65rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: var(--black, #141414);
+}
+
+.hubspot-form .hs-fieldtype-radio:has(select.hs-radio-select) > label {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.hubspot-form .input {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.hubspot-form .hs-input:not([type="radio"]):not([type="checkbox"]):not(select),
+.hubspot-form input.hs-input:not([type="radio"]):not([type="checkbox"]),
+.hubspot-form textarea.hs-input {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+  margin: 0;
+  min-height: 3.625rem;
+  padding: 1rem;
+  border: 1px solid rgba(20, 20, 20, 0.14);
+  border-radius: 0;
+  background: #fff;
+  color: var(--black, #141414);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.hubspot-form textarea.hs-input {
+  min-height: 10rem;
+  padding: 0.75rem 1rem;
+  resize: vertical;
+}
+
+.hubspot-form .hs-input:focus,
+.hubspot-form input.hs-input:focus,
+.hubspot-form textarea.hs-input:focus,
+.hubspot-form select.hs-input:focus {
+  outline: none;
+  border-color: var(--yellow, #ffb32e);
+  background: #fff;
+}
+
+.hubspot-form .hs-input::placeholder {
+  color: rgba(20, 20, 20, 0.45);
+  font-weight: 500;
+  opacity: 1;
+}
+
+.hubspot-form .hs-input.error,
+.hubspot-form .hs-input.invalid,
+.hubspot-form .hs-input.is-placeholder {
+  border-color: var(--red, #bf402e);
+}
+
+.hubspot-form .hs-error-msgs {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hubspot-form .hs-error-msgs label,
+.hubspot-form .hs-error-msg {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--red, #bf402e);
+}
+
+.hubspot-form .hs-fieldtype-radio:has(select.hs-radio-select) .inputs-list {
+  display: none !important;
+}
+
+.hubspot-form select.hs-input,
+.hubspot-form select.hs-radio-select {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+  margin: 0;
+  min-height: 3.625rem;
+  padding: 1rem 2.75rem 1rem 1rem;
+  border: 1px solid rgba(20, 20, 20, 0.14);
+  border-radius: 0;
+  background-color: #fff !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23141414' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 1rem center !important;
+  background-size: 0.75rem 0.5rem !important;
+  color: var(--black, #141414);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.hubspot-form select.hs-radio-select:invalid,
+.hubspot-form select.hs-radio-select.is-empty {
+  color: rgba(20, 20, 20, 0.45);
+}
+
+.hubspot-form select.hs-radio-select option {
+  color: var(--black, #141414);
+}
+
+.hubspot-form select.hs-radio-select option[value=""] {
+  color: rgba(20, 20, 20, 0.45);
+}
+
+.hubspot-form select.hs-input:focus,
+.hubspot-form select.hs-radio-select:focus {
+  outline: none;
+  border-color: var(--yellow, #ffb32e);
+}
+
+.hubspot-form .hs-submit,
+.hubspot-form .hs-submit .actions {
+  margin: 0;
+}
+
+.hubspot-form .hs-button,
+.hubspot-form input.hs-button,
+.hubspot-form .hs-button.primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  min-width: 12rem;
+  margin: 0;
+  padding: 1.5em 2rem 1.2em;
+  border: 0;
+  border-radius: 18.75rem;
+  background-color: var(--yellow, #ffb32e);
+  color: var(--black, #141414);
+  font-family: roca, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hubspot-form .hs-button:hover,
+.hubspot-form input.hs-button:hover,
+.hubspot-form .hs-button.primary:hover {
+  background-color: var(--black, #141414);
+  color: var(--white, #f7f7f7);
+}
+
+.hubspot-form .legal-consent-container,
+.hubspot-form .hs-richtext.hs-main-font-element {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--grey, #726d6d);
+}
+
+.hubspot-form .legal-consent-container a {
+  color: var(--black, #141414);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.hubspot-form .submitted-message {
+  margin: 0;
+  font-family: roca, sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--black, #141414);
+}
+
+@media screen and (max-width: 767px) {
+  .hubspot-form form.hs-form,
+  .hubspot-form .hs-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hubspot-form .hs_firstname,
+  .hubspot-form fieldset:has(.hs_lastname) {
+    grid-column: 1;
+  }
+
+  .hubspot-form .form-columns-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .hubspot-form .hs-richtext h1,
+  .hubspot-form .hs-richtext h2,
+  .hubspot-form .hs-richtext h3 {
+    font-size: 1.75rem;
+  }
+
+  .hubspot-form .hs-button,
+  .hubspot-form input.hs-button,
+  .hubspot-form .hs-button.primary {
+    width: 100% !important;
+  }
+}

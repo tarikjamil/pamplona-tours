@@ -1,30 +1,22 @@
 document.addEventListener("DOMContentLoaded", function () {
-  var splide = new Splide(".slider1", {
-    type: "slider",
-    perPage: 2,
-    perMove: 1,
-    pagination: false,
-    gap: "48rem",
-    breakpoints: {
-      991: {
-        // Tablet
-        perPage: 1,
-        gap: "24rem",
-        arrows: false,
+  document.querySelectorAll(".slider1").forEach(function (root) {
+    var el = root.querySelector(".swiper-track") || root;
+    el.classList.add("swiper");
+
+    new Swiper(el, {
+      slidesPerView: 1,
+      spaceBetween: 24,
+      watchOverflow: true,
+      navigation: {
+        nextEl: root.querySelector(".swiper-button-next"),
+        prevEl: root.querySelector(".swiper-button-prev"),
       },
-      767: {
-        // Mobile Landscape
-        perPage: 1,
-        gap: "24rem",
-        arrows: false,
+      breakpoints: {
+        992: {
+          slidesPerView: 2,
+          spaceBetween: 48,
+        },
       },
-      479: {
-        // Mobile Portrait
-        perPage: 1,
-        gap: "24rem",
-        arrows: false,
-      },
-    },
+    });
   });
-  splide.mount();
 });

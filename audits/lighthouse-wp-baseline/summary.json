@@ -1,0 +1,422 @@
+{
+  "generatedAt": "2026-12-01T14:04:08.567859+00:00",
+  "site": "https://www.pamplona-tours.com/",
+  "pages": [
+    {
+      "file": "contact-us-mobile.report.json",
+      "url": "https://www.pamplona-tours.com/contact-us/",
+      "formFactor": "mobile",
+      "fetchTime": "2026-12-01T14:03:46.745Z",
+      "lighthouseVersion": "12.6.0",
+      "scores": {
+        "performance": 59,
+        "accessibility": 46,
+        "best-practices": 54,
+        "seo": 85
+      },
+      "metrics": {
+        "FCP": {
+          "score": 0.7,
+          "value": 2430.6540000000005,
+          "display": "2.4\u00a0s"
+        },
+        "LCP": {
+          "score": 0,
+          "value": 16202.528000000006,
+          "display": "16.2\u00a0s"
+        },
+        "TBT": {
+          "score": 0.88,
+          "value": 214.5,
+          "display": "210\u00a0ms"
+        },
+        "CLS": {
+          "score": 1,
+          "value": 0,
+          "display": "0"
+        },
+        "SI": {
+          "score": 0.04,
+          "value": 12013.168222960923,
+          "display": "12.0\u00a0s"
+        },
+        "TTI": {
+          "score": 0,
+          "value": 28414.571950231948,
+          "display": "28.4\u00a0s"
+        }
+      },
+      "top_opportunities": [
+        {
+          "title": "Avoid enormous network payloads",
+          "display": "Total size was 6,807\u00a0KiB",
+          "score": 50
+        },
+        {
+          "title": "Serve static assets with an efficient cache policy",
+          "display": "5 resources found",
+          "score": 50
+        },
+        {
+          "title": "Minimize main-thread work",
+          "display": "6.0\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Serve images in next-gen formats",
+          "display": "Est savings of 3,334\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Reduce JavaScript execution time",
+          "display": "4.7\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Defer offscreen images",
+          "display": "Est savings of 4,315\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Avoid an excessive DOM size",
+          "display": "4,150 elements",
+          "score": 0
+        },
+        {
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 289\u00a0KiB",
+          "score": 0
+        }
+      ],
+      "failed_audits": [
+        "Does not use HTTPS",
+        "Browser errors were logged to the console",
+        "Serves images with low resolution",
+        "Uses third-party cookies",
+        "Uses ARIA roles on incompatible elements",
+        "`[role]`s do not have all required `[aria-*]` attributes",
+        "Background and foreground colors do not have a sufficient contrast ratio.",
+        "Document doesn't have a `<title>` element",
+        "`<frame>` or `<iframe>` elements do not have a title",
+        "Heading elements are not in a sequentially-descending order",
+        "Image elements do not have `[alt]` attributes",
+        "Links do not have a discernible name",
+        "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+        "Select elements do not have associated label elements.",
+        "Touch targets do not have sufficient size or spacing."
+      ]
+    },
+    {
+      "file": "home-desktop.report.json",
+      "url": "https://www.pamplona-tours.com/",
+      "formFactor": "desktop",
+      "fetchTime": "2026-12-01T14:03:16.105Z",
+      "lighthouseVersion": "12.6.0",
+      "scores": {
+        "performance": 36,
+        "accessibility": 57,
+        "best-practices": 52,
+        "seo": 69
+      },
+      "metrics": {
+        "FCP": {
+          "score": 0.05,
+          "value": 3124.863499999999,
+          "display": "3.1\u00a0s"
+        },
+        "LCP": {
+          "score": 0,
+          "value": 14640.289,
+          "display": "14.6\u00a0s"
+        },
+        "TBT": {
+          "score": 0.75,
+          "value": 222,
+          "display": "220\u00a0ms"
+        },
+        "CLS": {
+          "score": 0.52,
+          "value": 0.2372624312694239,
+          "display": "0.237"
+        },
+        "SI": {
+          "score": 0,
+          "value": 6914.738139906931,
+          "display": "6.9\u00a0s"
+        },
+        "TTI": {
+          "score": 0,
+          "value": 14708.682250000002,
+          "display": "14.7\u00a0s"
+        }
+      },
+      "top_opportunities": [
+        {
+          "title": "Serve static assets with an efficient cache policy",
+          "display": "3 resources found",
+          "score": 50
+        },
+        {
+          "title": "Serve images in next-gen formats",
+          "display": "Est savings of 866\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Properly size images",
+          "display": "Est savings of 419\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 214\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Eliminate render-blocking resources",
+          "display": "Est savings of 1,070\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Preconnect to required origins",
+          "display": "Est savings of 610\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Efficiently encode images",
+          "display": "Est savings of 159\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Use efficient cache lifetimes",
+          "display": "Est savings of 18\u00a0KiB",
+          "score": 50
+        }
+      ],
+      "failed_audits": [
+        "Does not use HTTPS",
+        "Browser errors were logged to the console",
+        "Serves images with low resolution",
+        "Uses third-party cookies",
+        "Background and foreground colors do not have a sufficient contrast ratio.",
+        "Document doesn't have a `<title>` element",
+        "`<frame>` or `<iframe>` elements do not have a title",
+        "Heading elements are not in a sequentially-descending order",
+        "Image elements do not have `[alt]` attributes",
+        "Input buttons do not have discernible text.",
+        "Form elements do not have associated labels",
+        "Links do not have a discernible name",
+        "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+        "Select elements do not have associated label elements.",
+        "Touch targets do not have sufficient size or spacing."
+      ]
+    },
+    {
+      "file": "home-mobile.report.json",
+      "url": "https://www.pamplona-tours.com/",
+      "formFactor": "mobile",
+      "fetchTime": "2026-12-01T14:02:54.397Z",
+      "lighthouseVersion": "12.6.0",
+      "scores": {
+        "performance": 60,
+        "accessibility": 41,
+        "best-practices": 54,
+        "seo": 69
+      },
+      "metrics": {
+        "FCP": {
+          "score": 0.68,
+          "value": 2466.9074,
+          "display": "2.5\u00a0s"
+        },
+        "LCP": {
+          "score": 0,
+          "value": 12617.539799999997,
+          "display": "12.6\u00a0s"
+        },
+        "TBT": {
+          "score": 0.97,
+          "value": 122,
+          "display": "120\u00a0ms"
+        },
+        "CLS": {
+          "score": 0.8,
+          "value": 0.136602928562043,
+          "display": "0.137"
+        },
+        "SI": {
+          "score": 0.45,
+          "value": 6092.694683445522,
+          "display": "6.1\u00a0s"
+        },
+        "TTI": {
+          "score": 0.13,
+          "value": 12769.449099999998,
+          "display": "12.8\u00a0s"
+        }
+      },
+      "top_opportunities": [
+        {
+          "title": "Serve static assets with an efficient cache policy",
+          "display": "3 resources found",
+          "score": 50
+        },
+        {
+          "title": "Minimize main-thread work",
+          "display": "5.3\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Reduce JavaScript execution time",
+          "display": "4.4\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Serve images in next-gen formats",
+          "display": "Est savings of 866\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 218\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Reduce initial server response time",
+          "display": "Root document took 1,030\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Eliminate render-blocking resources",
+          "display": "Est savings of 790\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Efficiently encode images",
+          "display": "Est savings of 159\u00a0KiB",
+          "score": 0
+        }
+      ],
+      "failed_audits": [
+        "Does not use HTTPS",
+        "Browser errors were logged to the console",
+        "Serves images with low resolution",
+        "Uses third-party cookies",
+        "Background and foreground colors do not have a sufficient contrast ratio.",
+        "Document doesn't have a `<title>` element",
+        "`<frame>` or `<iframe>` elements do not have a title",
+        "Heading elements are not in a sequentially-descending order",
+        "Image elements do not have `[alt]` attributes",
+        "Form elements do not have associated labels",
+        "Links do not have a discernible name",
+        "Links rely on color to be distinguishable.",
+        "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+        "Select elements do not have associated label elements.",
+        "Touch targets do not have sufficient size or spacing."
+      ]
+    },
+    {
+      "file": "travel-packages-mobile.report.json",
+      "url": "https://www.pamplona-tours.com/travel-packages/",
+      "formFactor": "mobile",
+      "fetchTime": "2026-12-01T14:03:32.399Z",
+      "lighthouseVersion": "12.6.0",
+      "scores": {
+        "performance": 69,
+        "accessibility": 41,
+        "best-practices": 54,
+        "seo": 77
+      },
+      "metrics": {
+        "FCP": {
+          "score": 0.69,
+          "value": 2453.1648000000005,
+          "display": "2.5\u00a0s"
+        },
+        "LCP": {
+          "score": 0,
+          "value": 11776.771050000003,
+          "display": "11.8\u00a0s"
+        },
+        "TBT": {
+          "score": 0.93,
+          "value": 164,
+          "display": "160\u00a0ms"
+        },
+        "CLS": {
+          "score": 1,
+          "value": 0,
+          "display": "0"
+        },
+        "SI": {
+          "score": 0.92,
+          "value": 3160.2288039986997,
+          "display": "3.2\u00a0s"
+        },
+        "TTI": {
+          "score": 0.17,
+          "value": 11784.271535000003,
+          "display": "11.8\u00a0s"
+        }
+      },
+      "top_opportunities": [
+        {
+          "title": "Serve static assets with an efficient cache policy",
+          "display": "3 resources found",
+          "score": 50
+        },
+        {
+          "title": "Minimize main-thread work",
+          "display": "5.4\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Reduce JavaScript execution time",
+          "display": "4.5\u00a0s",
+          "score": 0
+        },
+        {
+          "title": "Serve images in next-gen formats",
+          "display": "Est savings of 954\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Reduce unused JavaScript",
+          "display": "Est savings of 217\u00a0KiB",
+          "score": 0
+        },
+        {
+          "title": "Eliminate render-blocking resources",
+          "display": "Est savings of 770\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Reduce initial server response time",
+          "display": "Root document took 670\u00a0ms",
+          "score": 0
+        },
+        {
+          "title": "Efficiently encode images",
+          "display": "Est savings of 98\u00a0KiB",
+          "score": 0
+        }
+      ],
+      "failed_audits": [
+        "Does not use HTTPS",
+        "Browser errors were logged to the console",
+        "Serves images with low resolution",
+        "Uses third-party cookies",
+        "Background and foreground colors do not have a sufficient contrast ratio.",
+        "Document doesn't have a `<title>` element",
+        "`<frame>` or `<iframe>` elements do not have a title",
+        "Heading elements are not in a sequentially-descending order",
+        "Image elements do not have `[alt]` attributes",
+        "Links do not have a discernible name",
+        "Links rely on color to be distinguishable.",
+        "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+        "Select elements do not have associated label elements.",
+        "Issues were logged in the `Issues` panel in Chrome Devtools",
+        "Links do not have descriptive text"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+---
+description: Pin this repo to its project-scoped Webflow MCP only
+alwaysApply: true
+---
+
+# Webflow MCP — pamplona-tours
+
+Use **only** this project’s Webflow MCP server. Never fall back to another connection.
+
+## MCP server (required)
+
+- **Server name:** `webflow-pamplona-tours`
+- **Config:** `.cursor/mcp.json` → `url` `https://mcp.webflow.com/mcp` only
+- **Do not use:** `plugin-webflow-webflow`, any other repo’s `webflow-*` MCP, `mcp-remote`, `/sse`, or experimental transports
+
+If `webflow-pamplona-tours` is missing, unauthenticated, or shows **0 tools**, stop and ask the user to fix/authenticate it. Do **not** use another Webflow MCP.
+
+## Site pin
+
+| Field | Value |
+| --- | --- |
+| Display name | Running of the bulls |
+| Page title / brand | Pamplona Tours - Bucket list Events |
+| Short name / subdomain | `pamplonatours` |
+| Site ID | `6553d01293297610200e44a4` |
+| Workspace ID | `655832602cf38d9a43e7013d` |
+| Staging URL | `https://pamplonatours.webflow.io/` |
+| Live URL(s) | No custom domains on this Webflow site. Production marketing `https://www.pamplona-tours.com/` is WordPress (separate). |
+| Custom code host | Primary: Cloudflare Pages `https://pamplona-tours-code.pages.dev/` (site head/footer + page assets). Deploy with `npm run deploy`. Legacy Netlify `https://pamplona-tours.netlify.app/` should not be used. |
+
+**Do not use** the legacy 2021 site `pamplona-tours` / `605b11dab221a72f2b841ba7` (`https://pamplona-tours.webflow.io/`) — it is not in this MCP token’s site list.
+
+All Webflow MCP reads/writes for this workspace must target site ID `6553d01293297610200e44a4` only.
+
+## Safety
+
+- Do not publish, edit CMS, or change Designer content until the project MCP is authenticated, tools > 0, and `sites` list confirms only the intended site/workspace access.
+
+## Troubleshooting (0 tools while green)
+
+If `webflow-pamplona-tours` is green but shows 0 tools:
+
+1. Disable the Webflow plugin MCP (`plugin-webflow-webflow`) in this workspace
+2. Logout/clear auth on `webflow-pamplona-tours`
+3. Authenticate again
+4. In OAuth, select the correct workspace and CHECK this site (greyed-out = not owner/admin → will stay at 0 tools)
+5. Confirm UI shows ~37 tools, not 0
+
+Healthy log signal: `auth=valid` (not `auth=unknown`)

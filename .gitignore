@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+
+# Local site archives (large; keep out of git)
+backups/

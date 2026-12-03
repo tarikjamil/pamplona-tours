@@ -1,0 +1,3461 @@
+{
+  "base": "https://pamplonatours.webflow.io",
+  "pages_crawled": 59,
+  "urls_checked": 558,
+  "working": 458,
+  "broken": [
+    {
+      "url": "http://pastisseria.cat/en/portadamuseu",
+      "status": 429,
+      "final": "http://pastisseria.cat/en/portadamuseu",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.gruposilvestre.com/salamanca.htm",
+      "status": 429,
+      "final": "http://www.gruposilvestre.com/salamanca.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.fundaciomiro-bcn.org/",
+      "status": 403,
+      "final": "http://www.fundaciomiro-bcn.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle/",
+      "status": 404,
+      "final": "https://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.mnac.cat/index.jsp?lan=003",
+      "status": 404,
+      "final": "http://www.mnac.cat/index.jsp?lan=003",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/36678/ondarra/nightlife-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/47604/mount-igueldo/attraction-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/surfing/overview.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "status": 403,
+      "final": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.movelia.es/transicion_conda/venta.htm",
+      "status": 404,
+      "final": "https://www.movelia.es/transicion_conda/venta.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.lapedreraeducacio.org/eng/index.htm",
+      "status": 404,
+      "final": "https://www.lapedrera.com/ca/prepara-la-visita/contacte-escoleseng/index.htm/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.sanfermin.com/index.php/en/",
+      "status": 429,
+      "final": "http://www.sanfermin.com/index.php/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/horarios.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/horarios.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/index.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/index.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "status": 402,
+      "final": "https://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 402: Payment Required",
+      "internal": false
+    },
+    {
+      "url": "http://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://cdn.prod.website-files.com",
+      "status": 403,
+      "final": "https://cdn.prod.website-files.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://fonts.gstatic.com",
+      "status": 404,
+      "final": "https://fonts.gstatic.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://fonts.googleapis.com",
+      "status": 404,
+      "final": "https://fonts.googleapis.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+      "status": 403,
+      "final": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+      "sources": [
+        "https://pamplonatours.webflow.io/untitled"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://pamplona-tours.netlify.app/home.css",
+      "status": 404,
+      "final": "https://pamplona-tours.netlify.app/home.css",
+      "sources": [
+        "https://pamplonatours.webflow.io/"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/group-discounts",
+      "status": 404,
+      "final": "https://pamplonatours.webflow.io/group-discounts",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events",
+        "https://pamplonatours.webflow.io/about-us/our-staff",
+        "https://pamplonatours.webflow.io/about-us/pamplona-tours-services"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": true
+    },
+    {
+      "url": "https://mana.com.mx/rayando_el_sol_tour/",
+      "status": 404,
+      "final": "https://www.mana.com.mx/rayando_el_sol_tour/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/music-at-the-running-of-the-bulls"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://ricksteves.raileurope.com/us/rail/point_to_point/triprequest.htm",
+      "status": 404,
+      "final": "https://ricksteves.raileurope.com/us/rail/point_to_point/triprequest.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.bbb.org/us/tx/austin/profile/event-ticket-sales/bucket-list-events-0825-1000183973",
+      "status": 403,
+      "final": "https://www.bbb.org/us/tx/austin/profile/event-ticket-sales/bucket-list-events-0825-1000183973",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://university.webflow.com/lesson/add-and-nest-text-links-in-webflow",
+      "status": 403,
+      "final": "https://help.webflow.com/hc/en-us/articles/33961272940051",
+      "sources": [
+        "https://pamplonatours.webflow.io/donotdelete/components",
+        "https://pamplonatours.webflow.io/donotdelete/donotdelete"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://www.amazon.com/gp/product/B07GTC8LZG/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&amp;psc=1",
+      "status": 404,
+      "final": "https://www.amazon.com/gp/product/B07GTC8LZG/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&amp;psc=1",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/about-san-fermines-festival",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/about-san-fermines-festival",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/faqs",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/faqs",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/running-of-the-bulls-tips",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/running-of-the-bulls-tips",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.trustpilot.com/review/mybucketlistevents.com?_hsenc=p2ANqtz-_fEvK3Moyupaoe3ZacSo8PgWrASARAFFoGPC3tKqkpJlwUh1wDyVA1s2hn3vLHcJBo44gTqer7kdLkyQsP_bsXntPBCuiL-Mqb9im8c5YutC0Oq98&amp;_hsmi=2&amp;utm_campaign=Customer+Delight+Campaign&amp;utm_content=2&amp;utm_medium=email&amp;utm_source=hs_email",
+      "status": 403,
+      "final": "https://www.trustpilot.com/review/mybucketlistevents.com?_hsenc=p2ANqtz-_fEvK3Moyupaoe3ZacSo8PgWrASARAFFoGPC3tKqkpJlwUh1wDyVA1s2hn3vLHcJBo44gTqer7kdLkyQsP_bsXntPBCuiL-Mqb9im8c5YutC0Oq98&amp;_hsmi=2&amp;utm_campaign=Customer+Delight+Campaign&amp;utm_content=2&amp;utm_medium=email&amp;utm_source=hs_email",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    }
+  ],
+  "insecure": [
+    {
+      "url": "http://http//casagispert.com",
+      "status": null,
+      "final": "http://http//casagispert.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://blog.cutieonthecamino.com/wp-content/uploads/2012/04/shutterstock_98090099.jpg",
+      "status": null,
+      "final": "http://blog.cutieonthecamino.com/wp-content/uploads/2012/04/shutterstock_98090099.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://losburgosdeiruna.com/",
+      "status": null,
+      "final": "http://losburgosdeiruna.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://alpineliving.ua.edu/?p=1293",
+      "status": null,
+      "final": "http://alpineliving.ua.edu/?p=1293",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://pastisseria.cat/en/portadamuseu",
+      "status": 429,
+      "final": "http://pastisseria.cat/en/portadamuseu",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://caminoways.com/the-story-of-the-yellow-arrows-along-the-camino",
+      "status": 200,
+      "final": "https://caminoways.com/the-story-of-the-yellow-arrows-along-the-camino",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://pamplona-tours.com/",
+      "status": null,
+      "final": "http://pamplona-tours.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-4"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://caminoways.com/ways/french-way-camino-frances",
+      "status": 200,
+      "final": "https://caminoways.com/camino-frances",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://astoria7hotel.com/",
+      "status": 200,
+      "final": "https://onescreener.com/ariestogeldaftar",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://go.mybucketlistevents.com/pamplona-brochure",
+      "status": 200,
+      "final": "https://go.mybucketlistevents.com/pamplona-brochure",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://ondarraclub.com/",
+      "status": 200,
+      "final": "https://ondarraclub.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.barcelonarentabike.com/",
+      "status": 200,
+      "final": "https://a-bike.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.articketbcn.org/en/",
+      "status": 200,
+      "final": "https://articketbcn.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.beatrizfurest.com/",
+      "status": 200,
+      "final": "https://beatrizfurest.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.casabatllo.es/en",
+      "status": 200,
+      "final": "https://www.casabatllo.es/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.barcelonabybike.com/",
+      "status": 200,
+      "final": "https://barcelonabybike.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://santiago-compostela.net/",
+      "status": 200,
+      "final": "https://santiago-compostela.net/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.bullrunpamplona.com/",
+      "status": 200,
+      "final": "https://www.bullrunpamplona.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/pamplona-tours-services",
+        "https://pamplonatours.webflow.io/gallery"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.gruposilvestre.com/salamanca.htm",
+      "status": 429,
+      "final": "http://www.gruposilvestre.com/salamanca.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.lacatedraldelmar.es/",
+      "status": null,
+      "final": "http://www.lacatedraldelmar.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://www.fundaciomiro-bcn.org/",
+      "status": 403,
+      "final": "http://www.fundaciomiro-bcn.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.lajarana.com/",
+      "status": 200,
+      "final": "http://www.lajarana.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/pamplonas-penas"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.iata.org/",
+      "status": 200,
+      "final": "https://www.iata.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.federalcafe.es/",
+      "status": 200,
+      "final": "https://www.federalcafe.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle/",
+      "status": 404,
+      "final": "https://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.mnac.cat/index.jsp?lan=003",
+      "status": 404,
+      "final": "http://www.mnac.cat/index.jsp?lan=003",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/36678/ondarra/nightlife-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.minube.net/place/estafeta-street--a77798",
+      "status": 200,
+      "final": "https://www.minube.net/place/estafeta-street--a77798",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/running-of-the-bulls-balcony-rental"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://mybucketlistevents.com/",
+      "status": 200,
+      "final": "https://www.mybucketlistevents.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/our-staff",
+        "https://pamplonatours.webflow.io/donotdelete/components"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/47604/mount-igueldo/attraction-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/surfing/overview.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.monteigueldo.es/",
+      "status": 200,
+      "final": "https://www.monteigueldo.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "status": 403,
+      "final": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.ludustours.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/vip-balcony?__hstc=128602067.08752ecfc60e68ca2a950ea83dcc0237.1425413026480.1425413026480.1425413026480.1&amp;__hssc=128602067.2.1425413026481&amp;__hsfp=460401177",
+      "status": null,
+      "final": "http://www.ludustours.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/vip-balcony?__hstc=128602067.08752ecfc60e68ca2a950ea83dcc0237.1425413026480.1425413026480.1425413026480.1&amp;__hssc=128602067.2.1425413026481&amp;__hsfp=460401177",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.movelia.es/transicion_conda/venta.htm",
+      "status": 404,
+      "final": "https://www.movelia.es/transicion_conda/venta.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.hotelartsbarcelona.com/index.php?lang=en",
+      "status": 200,
+      "final": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/?lang=en",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.lapedreraeducacio.org/eng/index.htm",
+      "status": 404,
+      "final": "https://www.lapedrera.com/ca/prepara-la-visita/contacte-escoleseng/index.htm/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.oktoberfesttours.com/",
+      "status": 200,
+      "final": "https://www.oktoberfesttours.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com//wp-content/uploads/2015/01/faq1.png",
+      "status": null,
+      "final": "http://www.pamplona-tours.com//wp-content/uploads/2015/01/faq1.png",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-pamplona/trip-to-san-sebastian-spain/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-pamplona/trip-to-san-sebastian-spain/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-pamplona/getting-to-pamplona/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-pamplona/getting-to-pamplona/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-us/links/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-us/links/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/hotels/spain/barcelona/le-meridien-barcelona",
+      "status": 200,
+      "final": "https://www.cntraveler.com/hotels/spain/barcelona/le-meridien-barcelona",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-us/photo-gallery/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-us/photo-gallery/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/contact-us/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/contact-us/",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.mybucketlistevents.com/",
+      "status": 200,
+      "final": "https://www.mybucketlistevents.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/our-services/testimonials/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/our-services/testimonials/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/san-fermin-festival/pamplona-bullfight/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/san-fermin-festival/pamplona-bullfight/",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq",
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/san-fermin-festival/top-10-things-about-san-fermin/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/san-fermin-festival/top-10-things-about-san-fermin/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/wp-content/uploads/2015/08/IMG_27881.jpg",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/wp-content/uploads/2015/08/IMG_27881.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/testimonials"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/wp-content/uploads/2021/02/Running-of-the-Bulls-Bull-Fight-4.jpg",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/wp-content/uploads/2021/02/Running-of-the-Bulls-Bull-Fight-4.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.masimas.com/jamboree",
+      "status": 200,
+      "final": "https://jamboreejazz.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.sanfermin.com/index.php/en/",
+      "status": 429,
+      "final": "http://www.sanfermin.com/index.php/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/horarios.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/horarios.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/index.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/index.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "status": 402,
+      "final": "https://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 402: Payment Required",
+      "internal": false
+    },
+    {
+      "url": "http://www.vialis.es/",
+      "status": null,
+      "final": "http://www.vialis.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.es/horarios/english/index.html",
+      "status": 200,
+      "final": "https://www.renfe.com/es/es",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona",
+        "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.parkguell.cat/en/",
+      "status": null,
+      "final": "http://www.parkguell.cat/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/?idioma=5",
+      "status": 200,
+      "final": "https://www.pamplona.es/?idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/running-with-the-bulls-for-rookies",
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.youtube.com/watch?v=FM9SPxrLiqg",
+      "status": 200,
+      "final": "https://www.youtube.com/watch?v=FM9SPxrLiqg",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/about-the-festival",
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.youtube.com/watch?v=Ky3Iu8XmaFg",
+      "status": 200,
+      "final": "https://www.youtube.com/watch?v=Ky3Iu8XmaFg",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.sagradafamilia.org/en/",
+      "status": 200,
+      "final": "https://sagradafamilia.org/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.youtube.com/watch?v=jc1FD7CAmf0",
+      "status": 200,
+      "final": "https://www.youtube.com/watch?v=jc1FD7CAmf0",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/about-the-festival",
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.youtube.com/watch?v=ZFpwcEjiRgI",
+      "status": 200,
+      "final": "https://www.youtube.com/watch?v=ZFpwcEjiRgI",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/about-the-festival",
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.youtube.com/watch?v=wBk6h-kSmPE",
+      "status": 200,
+      "final": "https://www.youtube.com/watch?v=wBk6h-kSmPE",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/about-the-festival",
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.xe.com/ucc/",
+      "status": 200,
+      "final": "https://www.xe.com/currencyconverter/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.sagradafamilia.cat/sf-eng/?lang=0",
+      "status": 200,
+      "final": "http://www.sagradafamilia.cat/sf-eng/?lang=0",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/hotels/spain/madrid/hotel-ritz--madrid",
+      "status": 200,
+      "final": "https://www.cntraveler.com/hotels/madrid/the-mandarin-oriental-ritz-madrid",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://suquetdelalmirall.com/",
+      "status": 200,
+      "final": "https://www.agentyonder.com/journal/gay-bars-nyc",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://sanfermin.pamplona.es/verpagina.asp?idpag=3&amp;idioma=5",
+      "status": null,
+      "final": "http://sanfermin.pamplona.es/verpagina.asp?idpag=3&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "http://sanfermin.pamplona.es/verpagina.asp?idpag=4&amp;idioma=5",
+      "status": null,
+      "final": "http://sanfermin.pamplona.es/verpagina.asp?idpag=4&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "http://www.turismodepamplona.es/verPagina.aspx?idPag=1&amp;idioma=5",
+      "status": null,
+      "final": "http://www.turismodepamplona.es/verPagina.aspx?idPag=1&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "http://www.ticketsbar.es/es/menu/snacks",
+      "status": null,
+      "final": "http://www.ticketsbar.es/es/menu/snacks",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    }
+  ],
+  "redirects": [
+    {
+      "url": "http://caminoways.com/ways/french-way-camino-frances",
+      "status": 200,
+      "final": "https://caminoways.com/camino-frances",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://astoria7hotel.com/",
+      "status": 200,
+      "final": "https://onescreener.com/ariestogeldaftar",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.barcelonarentabike.com/",
+      "status": 200,
+      "final": "https://a-bike.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.articketbcn.org/en/",
+      "status": 200,
+      "final": "https://articketbcn.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.beatrizfurest.com/",
+      "status": 200,
+      "final": "https://beatrizfurest.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.barcelonabybike.com/",
+      "status": 200,
+      "final": "https://barcelonabybike.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://mybucketlistevents.com/",
+      "status": 200,
+      "final": "https://www.mybucketlistevents.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/our-staff",
+        "https://pamplonatours.webflow.io/donotdelete/components"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.hotelartsbarcelona.com/index.php?lang=en",
+      "status": 200,
+      "final": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/?lang=en",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.masimas.com/jamboree",
+      "status": 200,
+      "final": "https://jamboreejazz.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.es/horarios/english/index.html",
+      "status": 200,
+      "final": "https://www.renfe.com/es/es",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona",
+        "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.sagradafamilia.org/en/",
+      "status": 200,
+      "final": "https://sagradafamilia.org/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.xe.com/ucc/",
+      "status": 200,
+      "final": "https://www.xe.com/currencyconverter/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://apps.apple.com/us/app/guide-of-the-way-of-st-james/id858222947",
+      "status": 200,
+      "final": "https://apps.apple.com/us/app/buen-camino-de-santiago-app/id858222947",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/hotels/spain/madrid/hotel-ritz--madrid",
+      "status": 200,
+      "final": "https://www.cntraveler.com/hotels/madrid/the-mandarin-oriental-ritz-madrid",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "http://suquetdelalmirall.com/",
+      "status": 200,
+      "final": "https://www.agentyonder.com/journal/gay-bars-nyc",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://explorepartsunknown.com/destination/san-sebastian/",
+      "status": 200,
+      "final": "https://www.explorepartsunknown.com/destination/san-sebastian/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://unpkg.com/split-type",
+      "status": 200,
+      "final": "https://unpkg.com/split-type@0.3.4/umd/index.min.js",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://www.amazon.com/John-Brierley/e/B0034NMO4A",
+      "status": 200,
+      "final": "https://www.amazon.com/stores/John-Brierley/author/B0034NMO4A?ref=ap_rdr&shoppingPortalEnabled=true",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://www.novatail.co",
+      "status": 200,
+      "final": "https://www.tarikjamil.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events",
+        "https://pamplonatours.webflow.io/about-us/our-staff",
+        "https://pamplonatours.webflow.io/about-us/pamplona-tours-services"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/running-of-the-bulls-course-guide",
+      "status": 200,
+      "final": "https://www.mybucketlistevents.com/wp-content/uploads/2026/07/2027-Running-of-the-Bulls-Information-Packet.pdf",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/event/experience-pamplona/",
+      "status": 200,
+      "final": "https://www.mybucketlistevents.com/event/Running-of-the-Bulls/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/music-at-the-running-of-the-bulls"
+      ],
+      "error": null,
+      "internal": false
+    },
+    {
+      "url": "https://www.sansebastianturismoa.eus/en/",
+      "status": 200,
+      "final": "https://sansebastianturismoa.eus/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/itinerary"
+      ],
+      "error": null,
+      "internal": false
+    }
+  ],
+  "redirect_count": 22,
+  "weird": [
+    {
+      "url": "http://http//casagispert.com",
+      "status": null,
+      "final": "http://http//casagispert.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://blog.cutieonthecamino.com/wp-content/uploads/2012/04/shutterstock_98090099.jpg",
+      "status": null,
+      "final": "http://blog.cutieonthecamino.com/wp-content/uploads/2012/04/shutterstock_98090099.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://losburgosdeiruna.com/",
+      "status": null,
+      "final": "http://losburgosdeiruna.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://alpineliving.ua.edu/?p=1293",
+      "status": null,
+      "final": "http://alpineliving.ua.edu/?p=1293",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://pamplona-tours.com/",
+      "status": null,
+      "final": "http://pamplona-tours.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-4"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.lacatedraldelmar.es/",
+      "status": null,
+      "final": "http://www.lacatedraldelmar.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://www.ludustours.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/vip-balcony?__hstc=128602067.08752ecfc60e68ca2a950ea83dcc0237.1425413026480.1425413026480.1425413026480.1&amp;__hssc=128602067.2.1425413026481&amp;__hsfp=460401177",
+      "status": null,
+      "final": "http://www.ludustours.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/vip-balcony?__hstc=128602067.08752ecfc60e68ca2a950ea83dcc0237.1425413026480.1425413026480.1425413026480.1&amp;__hssc=128602067.2.1425413026481&amp;__hsfp=460401177",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com//wp-content/uploads/2015/01/faq1.png",
+      "status": null,
+      "final": "http://www.pamplona-tours.com//wp-content/uploads/2015/01/faq1.png",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-pamplona/trip-to-san-sebastian-spain/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-pamplona/trip-to-san-sebastian-spain/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-pamplona/getting-to-pamplona/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-pamplona/getting-to-pamplona/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-us/links/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-us/links/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/about-us/photo-gallery/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/about-us/photo-gallery/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/contact-us/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/contact-us/",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/our-services/testimonials/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/our-services/testimonials/",
+      "sources": [
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/san-fermin-festival/pamplona-bullfight/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/san-fermin-festival/pamplona-bullfight/",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq",
+        "https://pamplonatours.webflow.io/whats-included"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/san-fermin-festival/top-10-things-about-san-fermin/",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/san-fermin-festival/top-10-things-about-san-fermin/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/about-the-festival"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/wp-content/uploads/2015/08/IMG_27881.jpg",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/wp-content/uploads/2015/08/IMG_27881.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/about-us/testimonials"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona-tours.com/wp-content/uploads/2021/02/Running-of-the-Bulls-Bull-Fight-4.jpg",
+      "status": null,
+      "final": "http://www.pamplona-tours.com/wp-content/uploads/2021/02/Running-of-the-Bulls-Bull-Fight-4.jpg",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.vialis.es/",
+      "status": null,
+      "final": "http://www.vialis.es/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "internal": false
+    },
+    {
+      "url": "http://www.parkguell.cat/en/",
+      "status": null,
+      "final": "http://www.parkguell.cat/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>",
+      "internal": false
+    },
+    {
+      "url": "https://www.alsa.es./en/web/guest/home",
+      "status": null,
+      "final": "https://www.alsa.es./en/web/guest/home",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "<urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)>",
+      "internal": false
+    },
+    {
+      "url": "http://sanfermin.pamplona.es/verpagina.asp?idpag=3&amp;idioma=5",
+      "status": null,
+      "final": "http://sanfermin.pamplona.es/verpagina.asp?idpag=3&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "http://sanfermin.pamplona.es/verpagina.asp?idpag=4&amp;idioma=5",
+      "status": null,
+      "final": "http://sanfermin.pamplona.es/verpagina.asp?idpag=4&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "https://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "status": null,
+      "final": "https://www.pamplona-tours.com/package/estafeta-balcony-rental/",
+      "sources": [
+        "https://pamplonatours.webflow.io/accommodations"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "https://www.pamplona-tours.com/travel-packages/running-of-the-bulls-balcony-rental/",
+      "status": null,
+      "final": "https://www.pamplona-tours.com/travel-packages/running-of-the-bulls-balcony-rental/",
+      "sources": [
+        "https://pamplonatours.webflow.io/festival/itinerary"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "https://www.pamplona-tours.com/travel-packages/running-of-the-bulls-hotel/",
+      "status": null,
+      "final": "https://www.pamplona-tours.com/travel-packages/running-of-the-bulls-hotel/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights"
+      ],
+      "error": "Remote end closed connection without response",
+      "internal": false
+    },
+    {
+      "url": "http://www.turismodepamplona.es/verPagina.aspx?idPag=1&amp;idioma=5",
+      "status": null,
+      "final": "http://www.turismodepamplona.es/verPagina.aspx?idPag=1&amp;idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "http://www.ticketsbar.es/es/menu/snacks",
+      "status": null,
+      "final": "http://www.ticketsbar.es/es/menu/snacks",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "https://www.launica.eus/urte-berri-on/",
+      "status": null,
+      "final": "https://www.launica.eus/urte-berri-on/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/pamplonas-penas"
+      ],
+      "error": "<urlopen error timed out>",
+      "internal": false
+    },
+    {
+      "url": "https://www.rei.com/",
+      "status": null,
+      "final": "https://www.rei.com/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "The read operation timed out",
+      "internal": false
+    },
+    {
+      "url": "https://www.rei.com/product/109915/bodyglide-anti-chafe-balm-035-oz",
+      "status": null,
+      "final": "https://www.rei.com/product/109915/bodyglide-anti-chafe-balm-035-oz",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "The read operation timed out",
+      "internal": false
+    },
+    {
+      "url": "https://www.rei.com/product/141494/osprey-kyte-36-pack-womens",
+      "status": null,
+      "final": "https://www.rei.com/product/141494/osprey-kyte-36-pack-womens",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "The read operation timed out",
+      "internal": false
+    },
+    {
+      "url": "https://www.rei.com/product/127982/rei-co-op-ruckpack-65-travel-pack-mens",
+      "status": null,
+      "final": "https://www.rei.com/product/127982/rei-co-op-ruckpack-65-travel-pack-mens",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "The read operation timed out",
+      "internal": false
+    },
+    {
+      "url": "https://www.rei.com/rei-garage/product/173460/la-sportiva-spire-gtx-hiking-shoes-womens",
+      "status": null,
+      "final": "https://www.rei.com/rei-garage/product/173460/la-sportiva-spire-gtx-hiking-shoes-womens",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "The read operation timed out",
+      "internal": false
+    }
+  ],
+  "seo_issues": [
+    {
+      "url": "https://pamplonatours.webflow.io/",
+      "title": "Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages",
+      "title": "Packages - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/blog",
+      "title": "Blog - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/faq",
+      "title": "FAQ - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/contact",
+      "title": "Contact - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Contact Us"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us",
+      "title": "About Us - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/other-events",
+      "title": "Other Events - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/our-staff",
+      "title": "Our Staff - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/testimonials",
+      "title": "Testimonials - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/pamplona-tours-services",
+      "title": "Pamplona Tours Services - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/gallery",
+      "title": "Gallery - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Running of the Bulls Photo Gallery"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/whats-included",
+      "title": "What\u2019s Included - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/accommodations",
+      "title": "Accommodations - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/travel-agents",
+      "title": "Travel Agents - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/festival/itinerary",
+      "title": "Itinerary - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/festival/about-the-festival",
+      "title": "About the Festival - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/checkout",
+      "title": "Running of the bulls",
+      "issues": [
+        "missing_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Checkout"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/paypal-checkout",
+      "title": "Running of the bulls",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/order-confirmation",
+      "title": "Running of the bulls",
+      "issues": [
+        "missing_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Confirmed!"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/untitled",
+      "title": "Untitled",
+      "issues": [
+        "missing_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld",
+        "untitled_page"
+      ],
+      "h1s": [
+        "Heading"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/donotdelete/components",
+      "title": "components",
+      "issues": [
+        "missing_description",
+        "multiple_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld",
+        "utility_page_published"
+      ],
+      "h1s": [
+        "Heading 1",
+        "Heading 1"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/donotdelete/donotdelete",
+      "title": "DONOTDELETE",
+      "issues": [
+        "missing_description",
+        "multiple_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld",
+        "utility_page_published"
+      ],
+      "h1s": [
+        "Heading",
+        "Heading 1"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/401",
+      "title": "Protected page",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/404",
+      "title": "Not Found",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/categories/festival-infos",
+      "title": "Festival Information - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Festival Information"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/categories/pamplona",
+      "title": "Pamplona - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Pamplona"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/opening-ceremony-package",
+      "title": "2027 Opening Ceremony Package (July 5-8) - Package - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/mid-festival-package-san-fermin",
+      "title": "2027 Mid Festival Package (July 8-11 or July 9-12) - Package - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/closing-ceremonies-package",
+      "title": "2027 Closing Ceremonies Package (July 12-15) - Package - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "missing_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights",
+      "title": "2027 Quick Trip Package (2 Nights) - Package - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "missing_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Quick Trip Packages"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/running-of-the-bulls-balcony-rental",
+      "title": "Running of the Bulls Balcony Rental - Package - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "missing_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "What our clients say about our balcony locations:"
+      ],
+      "desc_len": 0
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/pobre-de-mi",
+      "title": "Pobre de Mi - The San Fermin's last Stand - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/the-legendary-cafe-iruna-in-pamplona-spain",
+      "title": "The Legendary Cafe Iruna in Pamplona, Spain - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/about-the-festival",
+      "title": "About the Festival - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/pamplonas-penas",
+      "title": "Pamplona's Penas - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+      "title": "A trip to San Sebastian from Pamplona! - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/categories/travel-advice",
+      "title": "Travel Advice - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Travel Advice"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain",
+      "title": "Trip to San Sebasti\u00e1n, Spain - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/getting-to-pamplona",
+      "title": "Getting to Pamplona - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip",
+      "title": "What to Know Before Your Trip - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/about-the-city-of-pamplona",
+      "title": "About the City of Pamplona - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/how-to-run-with-the-bulls",
+      "title": "How to Run with the Bulls - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/pamplona-bullfight",
+      "title": "Pamplona Bullfight - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/top-ten-things-about-the-san-fermin-festival-3-the-bull-fights",
+      "title": "Top Ten Things About the San Fermin Festival \u2013 #3 \u2013 The Bull Fights - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-4",
+      "title": "24 hours at San Fermin \u2013 what to expect part 4 - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/whats-the-big-deal-about-hemingway",
+      "title": "What\u2019s the big deal about Hemingway? - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Ernest Hemingway and Pamplona"
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit",
+      "title": "Suit Up! Your Running of the Bulls Outfit - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/food-tour-in-san-sebastian",
+      "title": "Food Tour in San Sebastian - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes",
+      "title": "Camino de Santiago \u2013 The Cliff Notes - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/running-with-the-bulls-for-rookies",
+      "title": "Running with the Bulls for Rookies - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [
+        "Hi, my name it Toby, and I\u2019m in love with Running with the Bulls."
+      ],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list",
+      "title": "Camino de Santiago Guide \u2013 The Packing List - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-2",
+      "title": "24 hours at San Fermin \u2013 what to expect part 2 - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-1",
+      "title": "24 hours at San Fermin \u2013 what to expect part 1 - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain",
+      "title": "Ideal Itinerary: One Day in Barcelona, Spain - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/top-10-things-about-san-fermin",
+      "title": "Our Top 10 Things About the San Fermin Festival - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/course-guide",
+      "title": "Running of the Bullls Course Guide - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid",
+      "title": "Trips to Barcelona & Madrid - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/music-at-the-running-of-the-bulls",
+      "title": "Music at the Running of the Bulls - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/fireworks-during-the-san-fermin-festival",
+      "title": "Fireworks during the San Fermin Festival - Pamplona Tours - Bucket list Events",
+      "issues": [
+        "generic_description",
+        "missing_h1",
+        "missing_canonical",
+        "missing_og_image",
+        "no_jsonld"
+      ],
+      "h1s": [],
+      "desc_len": 593
+    }
+  ],
+  "page_meta_sample": {
+    "https://pamplonatours.webflow.io/": {
+      "status": 200,
+      "title": "Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 31,
+      "http_links_in_page": 0,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/packages": {
+      "status": 200,
+      "title": "Packages - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 11,
+      "http_links_in_page": 0,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/blog": {
+      "status": 200,
+      "title": "Blog - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 33,
+      "http_links_in_page": 0,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/faq": {
+      "status": 200,
+      "title": "FAQ - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 22,
+      "http_links_in_page": 4,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/contact": {
+      "status": 200,
+      "title": "Contact - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [
+        "Contact Us"
+      ],
+      "h1_count": 1,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 5,
+      "http_links_in_page": 0,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/about-us": {
+      "status": 200,
+      "title": "About Us - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 22,
+      "http_links_in_page": 0,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/about-us/other-events": {
+      "status": 200,
+      "title": "Other Events - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 9,
+      "http_links_in_page": 1,
+      "mailto": [],
+      "tel": []
+    },
+    "https://pamplonatours.webflow.io/about-us/our-staff": {
+      "status": 200,
+      "title": "Our Staff - Pamplona Tours - Bucket list Events",
+      "desc": "Join Pamplona Tours by Bucket List Events for an unforgettable San Fermin experience. Since 1591, the festival has captivated millions with traditions like the \"Running of the Bulls\" and nightly fireworks. Our tours, established in 2007, offer premium balconies, centrally located hotels, deep dives into Pamplona traditions, and local trips, providing a one-of-a-kind experience. With a friendly and knowledgeable on-site staff, we ensure a seamless and authentic celebration of this unique Spanish festival. Discover what sets us apart and immerse yourself in the vibrant culture of Pamplona",
+      "canonical": null,
+      "og_title": null,
+      "og_desc": null,
+      "og_image": null,
+      "og_url": null,
+      "robots": null,
+      "h1s": [],
+      "h1_count": 0,
+      "html_lang": "en",
+      "jsonld_count": 0,
+      "viewport": true,
+      "imgs_missing_alt": 0,
+      "imgs_empty_alt": 7,
+      "http_links_in_page": 1,
+      "mailto": [],
+      "tel": []
+    }
+  },
+  "internal_404s": [
+    {
+      "url": "https://pamplonatours.webflow.io/group-discounts",
+      "status": 404,
+      "final": "https://pamplonatours.webflow.io/group-discounts",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events",
+        "https://pamplonatours.webflow.io/about-us/our-staff",
+        "https://pamplonatours.webflow.io/about-us/pamplona-tours-services"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": true
+    }
+  ],
+  "external_broken": [
+    {
+      "url": "http://pastisseria.cat/en/portadamuseu",
+      "status": 429,
+      "final": "http://pastisseria.cat/en/portadamuseu",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/13",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/10",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/14",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/4",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/6",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/7",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/9",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "status": 404,
+      "final": "https://www.cntraveler.com/gallery/best-hotels-in-spain-and-portugal/8",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.gruposilvestre.com/salamanca.htm",
+      "status": 429,
+      "final": "http://www.gruposilvestre.com/salamanca.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.fundaciomiro-bcn.org/",
+      "status": 403,
+      "final": "http://www.fundaciomiro-bcn.org/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle/",
+      "status": 404,
+      "final": "https://www.csj.org.uk/the-present-day-pilgrimage/st-james-the-apostle",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.mnac.cat/index.jsp?lan=003",
+      "status": 404,
+      "final": "http://www.mnac.cat/index.jsp?lan=003",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/36678/ondarra/nightlife-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/europe/spain/basque-country/san-sebastian/47604/mount-igueldo/attraction-detail.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://travel.nytimes.com/travel/guides/surfing/overview.html?inline=nyt-classifier",
+      "status": 403,
+      "final": "https://www.nytimes.com/section/travel?inline=nyt-classifier",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "status": 403,
+      "final": "http://www.nytimes.com/2011/08/07/travel/36-hours-in-san-sebastin-spain.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "http://www.movelia.es/transicion_conda/venta.htm",
+      "status": 404,
+      "final": "https://www.movelia.es/transicion_conda/venta.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.lapedreraeducacio.org/eng/index.htm",
+      "status": 404,
+      "final": "https://www.lapedrera.com/ca/prepara-la-visita/contacte-escoleseng/index.htm/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=190&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=279&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "status": 404,
+      "final": "https://www.pamplona.es/VerPagina.asp?IdPag=265&amp;Idioma=5",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.sanfermin.com/index.php/en/",
+      "status": 429,
+      "final": "http://www.sanfermin.com/index.php/en/",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights"
+      ],
+      "error": "HTTP Error 429: Too Many Requests",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/horarios.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/horarios.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/faq"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.renfe.com/EN/viajeros/index.html",
+      "status": 404,
+      "final": "https://www.renfe.com/EN/viajeros/index.html",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "http://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "status": 402,
+      "final": "https://www.travelandleisure.com/worlds-best/cities-in-europe",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+        "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain"
+      ],
+      "error": "HTTP Error 402: Payment Required",
+      "internal": false
+    },
+    {
+      "url": "http://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "sources": [
+        "https://pamplonatours.webflow.io/packages/closing-ceremonies-package"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://cdn.prod.website-files.com",
+      "status": 403,
+      "final": "https://cdn.prod.website-files.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://fonts.gstatic.com",
+      "status": 404,
+      "final": "https://fonts.gstatic.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://fonts.googleapis.com",
+      "status": 404,
+      "final": "https://fonts.googleapis.com",
+      "sources": [
+        "https://pamplonatours.webflow.io/",
+        "https://pamplonatours.webflow.io/401",
+        "https://pamplonatours.webflow.io/404",
+        "https://pamplonatours.webflow.io/about-us",
+        "https://pamplonatours.webflow.io/about-us/other-events"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+      "status": 403,
+      "final": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+      "sources": [
+        "https://pamplonatours.webflow.io/untitled"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://pamplona-tours.netlify.app/home.css",
+      "status": 404,
+      "final": "https://pamplona-tours.netlify.app/home.css",
+      "sources": [
+        "https://pamplonatours.webflow.io/"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://mana.com.mx/rayando_el_sol_tour/",
+      "status": 404,
+      "final": "https://www.mana.com.mx/rayando_el_sol_tour/",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/music-at-the-running-of-the-bulls"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://ricksteves.raileurope.com/us/rail/point_to_point/triprequest.htm",
+      "status": 404,
+      "final": "https://ricksteves.raileurope.com/us/rail/point_to_point/triprequest.htm",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/getting-to-pamplona"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.bbb.org/us/tx/austin/profile/event-ticket-sales/bucket-list-events-0825-1000183973",
+      "status": 403,
+      "final": "https://www.bbb.org/us/tx/austin/profile/event-ticket-sales/bucket-list-events-0825-1000183973",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://university.webflow.com/lesson/add-and-nest-text-links-in-webflow",
+      "status": 403,
+      "final": "https://help.webflow.com/hc/en-us/articles/33961272940051",
+      "sources": [
+        "https://pamplonatours.webflow.io/donotdelete/components",
+        "https://pamplonatours.webflow.io/donotdelete/donotdelete"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    },
+    {
+      "url": "https://www.amazon.com/gp/product/B07GTC8LZG/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&amp;psc=1",
+      "status": 404,
+      "final": "https://www.amazon.com/gp/product/B07GTC8LZG/ref=ppx_yo_dt_b_asin_title_o05_s02?ie=UTF8&amp;psc=1",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/about-san-fermines-festival",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/about-san-fermines-festival",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/faqs",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/faqs",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/pamplona",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/running-of-the-bulls-tips",
+      "status": 404,
+      "final": "https://www.mybucketlistevents.com/annual-festivals/running-of-the-bulls-in-pamplona-spain/running-of-the-bulls-tips",
+      "sources": [
+        "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit"
+      ],
+      "error": "HTTP Error 404: Not Found",
+      "internal": false
+    },
+    {
+      "url": "https://www.trustpilot.com/review/mybucketlistevents.com?_hsenc=p2ANqtz-_fEvK3Moyupaoe3ZacSo8PgWrASARAFFoGPC3tKqkpJlwUh1wDyVA1s2hn3vLHcJBo44gTqer7kdLkyQsP_bsXntPBCuiL-Mqb9im8c5YutC0Oq98&amp;_hsmi=2&amp;utm_campaign=Customer+Delight+Campaign&amp;utm_content=2&amp;utm_medium=email&amp;utm_source=hs_email",
+      "status": 403,
+      "final": "https://www.trustpilot.com/review/mybucketlistevents.com?_hsenc=p2ANqtz-_fEvK3Moyupaoe3ZacSo8PgWrASARAFFoGPC3tKqkpJlwUh1wDyVA1s2hn3vLHcJBo44gTqer7kdLkyQsP_bsXntPBCuiL-Mqb9im8c5YutC0Oq98&amp;_hsmi=2&amp;utm_campaign=Customer+Delight+Campaign&amp;utm_content=2&amp;utm_medium=email&amp;utm_source=hs_email",
+      "sources": [
+        "https://pamplonatours.webflow.io/travel-agents"
+      ],
+      "error": "HTTP Error 403: Forbidden",
+      "internal": false
+    }
+  ],
+  "http_in_html_pages": [
+    {
+      "url": "https://pamplonatours.webflow.io/faq",
+      "count": 4
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/other-events",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/our-staff",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/testimonials",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/about-us/pamplona-tours-services",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/gallery",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/whats-included",
+      "count": 5
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/travel-agents",
+      "count": 2
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/festival/about-the-festival",
+      "count": 4
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/donotdelete/components",
+      "count": 4
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/closing-ceremonies-package",
+      "count": 7
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/quick-trip-package-2-nights",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/packages/running-of-the-bulls-balcony-rental",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/about-the-festival",
+      "count": 6
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/pamplonas-penas",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/a-trip-to-san-sebastian-from-pamplona",
+      "count": 8
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/trip-to-san-sebastian-spain",
+      "count": 8
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/getting-to-pamplona",
+      "count": 3
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/what-to-know-before-your-trip",
+      "count": 2
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/24-hours-at-san-fermin-what-to-expect-part-4",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/suit-up-your-running-of-the-bulls-outfit",
+      "count": 10
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/camino-de-santiago-the-cliff-notes",
+      "count": 4
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/running-with-the-bulls-for-rookies",
+      "count": 1
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/camino-de-santiago-guide-the-packing-list",
+      "count": 2
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/ideal-itinerary-one-day-in-barcelona-spain",
+      "count": 19
+    },
+    {
+      "url": "https://pamplonatours.webflow.io/post/trips-to-barcelona-madrid",
+      "count": 13
+    }
+  ]
+}

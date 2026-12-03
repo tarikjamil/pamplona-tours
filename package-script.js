@@ -57,7 +57,7 @@ $(".scroll-animation").each(function (index) {
   tl.from(targetElement, {
     duration: 1,
     delay: 0.3,
-    y: "50rem",
+    y: "3.125rem",
     opacity: 0,
     ease: "Quint.easeOut",
     stagger: {

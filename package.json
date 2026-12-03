@@ -1,0 +1,17 @@
+{
+  "name": "pamplona-tours-code",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pamplona Tours custom code (Cloudflare Pages)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "predeploy": "mkdir -p public && cp -f script.js style.css home.js blog.css blog.js package-script.js product.js product.css article.js article.css ScrollSmoother.min.js llms.txt public/",
+    "dev": "npx wrangler pages dev public --compatibility-date=2025-11-01",
+    "deploy": "npm run predeploy && npx wrangler pages deploy public --project-name=pamplona-tours-code --branch=main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}
